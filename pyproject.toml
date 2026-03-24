@@ -1,0 +1,5 @@
+[project]
+name = "PySide QtQuick Project"
+
+[tool.pyside6-project]
+files = ["main.py", "calc/ApplicationState.qml", "calc/BackspaceButton.qml", "calc/CalculatorButton.qml", "calc/Display.qml", "calc/Main.qml", "calc/NumberPad.qml", "calc/calculator.js", "calc/qmldir"]
